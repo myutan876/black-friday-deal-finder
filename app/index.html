@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Black Friday &amp; Cyber Monday Deals, Checked Today</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each checked at its store on Nov 28, 2026. Search, filter, sort, and compare the same product across stores.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">&#9679;</span>
+      <div>
+        <h1 class="brand-name">DealBeacon</h1>
+        <p class="brand-tag">Black Friday &amp; Cyber Monday deals, checked today</p>
+      </div>
+    </div>
+    <p class="header-stats"><strong id="stat-deals">31 deals</strong> &middot; <span id="stat-products">30 products</span> &middot; <span id="stat-stores">5 stores</span></p>
+  </div>
+</header>
+
+<main class="page">
+  <section class="controls" aria-label="Find deals">
+    <div class="search-row">
+      <label class="search-label" for="search-input">Search deals</label>
+      <input id="search-input" type="search" placeholder="Try &quot;airpods&quot;, &quot;dyson&quot;, &quot;lego&quot;&hellip;" autocomplete="off">
+    </div>
+    <div class="chip-row" id="category-chips" role="group" aria-label="Category"></div>
+    <div class="filter-row">
+      <label class="filter-field">Store
+        <select id="store-filter">
+          <option value="all">All stores</option>
+          <option>Amazon</option>
+          <option>Best Buy</option>
+          <option>Costco</option>
+          <option>Target</option>
+          <option>Walmart</option>
+        </select>
+      </label>
+      <label class="filter-field">Discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="filter-field">Verdict
+        <select id="signal-filter">
+          <option value="all">Any verdict</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong price only</option>
+          <option value="routine">Routine sale only</option>
+        </select>
+      </label>
+      <label class="filter-field">Sort by
+        <select id="sort-select">
+          <option value="discount">Biggest discount</option>
+          <option value="price-low">Lowest price</option>
+          <option value="price-high">Highest price</option>
+          <option value="savings">Biggest saving</option>
+          <option value="name">Name A&ndash;Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="view-tabs" role="tablist" aria-label="Views">
+      <button id="tab-all" class="view-tab active" role="tab" aria-selected="true" type="button">All deals</button>
+      <button id="tab-compare" class="view-tab" role="tab" aria-selected="false" type="button">Compare across stores</button>
+    </div>
+  </section>
+
+  <p class="results-line" id="results-line"></p>
+
+  <section id="all-view" aria-label="Deal list">
+    <div class="deal-grid" id="deal-grid"></div>
+    <p class="empty-note" id="empty-note" hidden>No deals match. Clear the search or loosen a filter.</p>
+  </section>
+
+  <section id="compare-view" aria-label="Same product at more than one store" hidden>
+    <p class="compare-intro">The same product, checked at two stores. The lower price is marked.</p>
+    <div class="compare-list" id="compare-list"></div>
+  </section>
+
+  <section class="howto" aria-label="How these deals were checked">
+    <h2>How these deals were checked</h2>
+    <p>Every price on this page was read on <strong>Nov 28, 2026 (UTC)</strong> at the store named on its card, or in a deals source that names that store. The discount is computed from the sale price and the usual price shown. Each card carries a verdict: <strong>New low</strong> means trackers call it the lowest price yet, <strong>Strong price</strong> means a deep cut worth acting on, and <strong>Routine sale</strong> means a real discount, but a modest one. Prices change fast during Black Friday week, so always confirm the price on the store page before you buy.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>DealBeacon is an independent deal finder. Store names and product names belong to their owners. Prices in USD, checked Nov 28, 2026 (UTC). Deals may sell out or change price without notice.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
